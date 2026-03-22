@@ -1,0 +1,18 @@
+# SmartBudget configuration
+# LLM access is handled by the agent layer (no API keys needed)
+
+watch:
+  incoming_dir: data/receipts/incoming
+  archive_dir: data/receipts/archive
+  failed_dir: data/receipts/failed
+  debounce_seconds: 2.0
+
+database:
+  path: data/db/smartbudget.db
+
+budget:
+  monthly_nok: 8000
+  weekly_nok: 2000
+  alert_thresholds: [0.50, 0.80, 1.00]
+
+categories_file: config/categories.json

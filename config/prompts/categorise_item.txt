@@ -1,0 +1,8 @@
+Categorise this Norwegian grocery item into exactly one category.
+
+Available categories:
+dairy, meat, fish, fruit, vegetables, bakery, grains, canned, beverages, frozen, snacks, spices, household, personal_care, other
+
+Item: {item_name}
+
+Return ONLY the category slug (one word, lowercase). Nothing else.

@@ -1,0 +1,140 @@
+{
+  "meieri": {
+    "category": "dairy",
+    "items": [
+      "melk", "lettmelk", "helmelk", "skummet melk", "kulturmelk",
+      "yoghurt", "skyr", "rømme", "lettrømme", "kremost",
+      "smør", "meierismør", "fløte", "matfløte", "kremfløte",
+      "ost", "norvegia", "jarlsberg", "brunost", "gulost",
+      "cottage cheese", "mozzarella", "parmesan", "cheddar",
+      "egg", "frittgående egg"
+    ]
+  },
+  "kjøtt": {
+    "category": "meat",
+    "items": [
+      "kyllingfilet", "kyllinglår", "kyllingbryst", "hel kylling",
+      "kjøttdeig", "storfe kjøttdeig", "svine kjøttdeig",
+      "svinekoteletter", "svinekjøtt", "bacon", "skinke",
+      "biff", "ytrefilet", "indrefilet", "entrecôte",
+      "lam", "lammekjøtt", "lammelår",
+      "pølser", "grillpølser", "wiener", "medisterkaker",
+      "kjøttboller", "karbonader", "leverpostei"
+    ]
+  },
+  "fisk": {
+    "category": "fish",
+    "items": [
+      "laks", "laksfilet", "røkt laks", "ørret",
+      "torsk", "torskfilet", "sei", "seifilest",
+      "reker", "tunfisk", "makrell", "sardiner",
+      "fiskepinner", "fiskekaker", "fiskeboller",
+      "pangasius", "hyse", "kveite"
+    ]
+  },
+  "frukt": {
+    "category": "fruit",
+    "items": [
+      "epler", "bananer", "appelsiner", "klementiner",
+      "druer", "jordbær", "blåbær", "bringebær",
+      "pærer", "plommer", "mango", "ananas",
+      "sitron", "lime", "kiwi", "avokado",
+      "vannmelon", "melon", "nektariner", "fersken"
+    ]
+  },
+  "grønnsaker": {
+    "category": "vegetables",
+    "items": [
+      "poteter", "gulrøtter", "løk", "hvitløk",
+      "tomat", "tomater", "agurk", "paprika",
+      "brokkoli", "blomkål", "spinat", "salat",
+      "isbergsalat", "ruccola", "mais", "erter",
+      "bønner", "squash", "aubergine", "sopp",
+      "sjampinjong", "selleri", "purre", "kål",
+      "rødkål", "søtpotet", "ingefær", "chili"
+    ]
+  },
+  "bakeri": {
+    "category": "bakery",
+    "items": [
+      "brød", "grovbrød", "loff", "rundstykker",
+      "knekkebrød", "polarbrød", "lomper", "lefse",
+      "boller", "kanelboller", "wienerbrød", "croissant",
+      "kake", "sjokoladekake"
+    ]
+  },
+  "kornvarer": {
+    "category": "grains",
+    "items": [
+      "ris", "pasta", "spaghetti", "penne", "makaroni",
+      "havregryn", "müsli", "cornflakes", "knekkebrød",
+      "mel", "hvetemel", "sammalt mel",
+      "couscous", "nudler", "tortilla", "tacoskjell",
+      "bulgur", "quinoa"
+    ]
+  },
+  "hermetikk": {
+    "category": "canned",
+    "items": [
+      "hermetiske tomater", "tomatpuré", "tomatsaus",
+      "bønner på boks", "mais på boks", "erter på boks",
+      "tunfisk på boks", "makrell i tomat",
+      "kokosmekl", "kokosmelk"
+    ]
+  },
+  "drikke": {
+    "category": "beverages",
+    "items": [
+      "juice", "appelsinjuice", "eplejuice",
+      "brus", "cola", "solo", "fanta",
+      "vann", "mineralvann", "farris",
+      "kaffe", "te", "kakao",
+      "øl", "vin", "sider"
+    ]
+  },
+  "frossenvarer": {
+    "category": "frozen",
+    "items": [
+      "frosne grønnsaker", "frosne bær", "frossenpizza",
+      "is", "iskrem", "pinneis",
+      "frosne middagsretter", "fishfingers", "pommes frites",
+      "frosne reker"
+    ]
+  },
+  "snacks": {
+    "category": "snacks",
+    "items": [
+      "chips", "popcorn", "nøtter", "sjokolade",
+      "godteri", "kjeks", "småkaker",
+      "müslibar", "proteinbar", "tørket frukt"
+    ]
+  },
+  "krydder": {
+    "category": "spices",
+    "items": [
+      "salt", "pepper", "paprikapulver", "kanel",
+      "karri", "gurkemeie", "oregano", "basilikum",
+      "timian", "rosmarin", "spisskummen", "chiliflak",
+      "hvitløkspulver", "buljong", "grønnsaksbuljong",
+      "kyllingbuljong", "soyasaus", "sriracha", "ketchup",
+      "sennep", "majones"
+    ]
+  },
+  "husholdning": {
+    "category": "household",
+    "items": [
+      "tørkepapir", "toalettpapir", "oppvaskmiddel",
+      "vaskemiddel", "skyllemiddel", "rengjøringsmiddel",
+      "søppelposer", "aluminiumsfolie", "bakepapir",
+      "matpapir", "plastfolie"
+    ]
+  },
+  "personlig": {
+    "category": "personal_care",
+    "items": [
+      "sjampo", "balsam", "tannkrem", "tannbørste",
+      "deodorant", "såpe", "barberskum", "barberblad",
+      "plaster", "paracet"
+    ]
+  }
+}
